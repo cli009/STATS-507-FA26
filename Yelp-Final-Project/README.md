@@ -1,4 +1,4 @@
-# Predicting Later Restaurant Ratings from Early Yelp Review Language Under a Chronological Split
+# Predicting Later Restaurant Ratings from Earlier Yelp Review Language Under a Chronological Split
 
 This repository contains the executable Jupyter notebook workflow for **DATASCI 507**, testing whether word-proportion features from a restaurant's earlier reviews predict its later average star rating on the Yelp Open Dataset.
 
